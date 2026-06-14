@@ -1,0 +1,15 @@
+{
+  "name": "cc-wechat-remote",
+  "owner": {
+    "name": "FanxingTree",
+    "url": "https://github.com/FanxingTree"
+  },
+  "plugins": [
+    {
+      "name": "cc-wechat-remote",
+      "source": ".",
+      "description": "把 Claude Code 通知与托管接入微信（跨平台 macOS/Linux/Windows）；一键向导自动检测 claude-to-im 并配置 Node hooks；含 macOS「合盖续航」防睡，合盖也让任务跑完",
+      "version": "0.2.0"
+    }
+  ]
+}
