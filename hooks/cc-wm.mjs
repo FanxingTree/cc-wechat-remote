@@ -276,11 +276,13 @@ async function runGuardian(sid, claudePid, base) {
     if (lidOk) setDisableSleep(true); // 每拍重申，自愈多会话竞态
     const closed = lidClosed();
     if (lidOk && closed && !lidWasClosed) {
-      displaySleepNow(); // 刚合盖 → 主动熄屏省电
-      if (!notifiedClosed) {
-        notifiedClosed = true;
-        try { await sendWeixin(`💻 [${base}] 已合盖，任务继续在跑（合盖续航）；跑完会自动还原、让机器睡。`); } catch {}
-      }
+      // 刚合盖：熄屏省电 + 发微信。每次合盖都发——开盖时会把标志重置。
+      displaySleepNow();
+      notifiedClosed = true;
+      try { await sendWeixin(`💻 [${base}] 已合盖，任务继续在跑（合盖续航）；跑完会自动还原、让机器睡。`); } catch {}
+    } else if (lidOk && !closed && lidWasClosed) {
+      // 刚开盖：重置标志，下次合盖再提醒（修复「合盖→开盖→合盖」后收不到通知）。
+      notifiedClosed = false;
     }
     lidWasClosed = closed;
     await sleep(2000);
