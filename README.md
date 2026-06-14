@@ -18,7 +18,7 @@ cc-wechat-remote 就是把这条链路接起来的，分三块：
 ```
 Claude Code ──事件──▶ cc-wm.mjs ──▶ wx-notify ──▶ 微信（你的手机）
                                                        │
-                                                  你回复"准"
+                                                  你回复"批准"
                                                        │
 微信 daemon ◀── managed-relay ◀───────────────────────┘
      │
