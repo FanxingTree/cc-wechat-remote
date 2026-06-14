@@ -45,7 +45,7 @@ Claude Code ──事件──▶ cc-wm.mjs ──▶ wx-notify ──▶ 微信
 - **Node.js ≥ 20**
 - 已安装并配置好 **[claude-to-im](https://github.com/op7418/Claude-to-IM-skill)**，使 Claude Code 已与微信账号绑定。本工具复用它已登录的账号，不需要额外扫码。
 
-> 如果你还没装 claude-to-im，安装向导会**先征得你同意，再手把手带你装好并扫码登录**——不是甩个链接让你自己弄。
+> 如果你还没装 claude-to-im，下面命令的安装向导会**先征得你同意，再手把手带你装好并扫码登录**，无需让您自行研究。
 
 ---
 
