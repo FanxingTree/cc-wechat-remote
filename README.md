@@ -40,6 +40,22 @@ Claude Code ──事件──▶ cc-wm.mjs ──▶ wx-notify ──▶ 微信
 
 ---
 
+## 截图
+
+**📱 微信里收到的实际消息**——合盖续航状态、长任务完成、选择题、权限请求，都直接发到手机：
+
+<p align="center">
+  <img src="assets/wechat-demo.png" width="420" alt="微信里收到的实际消息">
+</p>
+
+**开启口令时的反馈**（在 CC 会话里输入即可，对 Claude 透明）：
+
+<img src="assets/enable-notify.png" width="660" alt="开启微信通知">
+
+<img src="assets/enable-lidawake.png" width="660" alt="开启合盖续航">
+
+---
+
 ## 前置条件
 
 - **Node.js ≥ 20**

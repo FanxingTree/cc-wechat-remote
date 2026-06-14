@@ -42,6 +42,22 @@ WeChat daemon ◀── managed-relay ◀─────────────
 
 ---
 
+## Screenshots
+
+**📱 Real messages in WeChat** — lid-awake status, long-task completion, a choice prompt, a permission request, all pushed to your phone:
+
+<p align="center">
+  <img src="assets/wechat-demo.png" width="420" alt="Messages received in WeChat">
+</p>
+
+**Toggling it on** (just type the password in a CC session — transparent to Claude):
+
+<img src="assets/enable-notify.png" width="660" alt="Enable WeChat notifications">
+
+<img src="assets/enable-lidawake.png" width="660" alt="Enable lid-awake">
+
+---
+
 ## Prerequisites
 
 - **Node.js ≥ 20**
